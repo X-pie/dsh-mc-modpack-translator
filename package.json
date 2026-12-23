@@ -1,0 +1,53 @@
+{
+  "name": "@local/dsh-mc-modpack-translator",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Minecraft modpack translator for DeepSeek Harness: scans quests, lang, Patchouli, KubeJS, FancyMenu, tips, mod jar language/data, class configs, KubeJS hardcoded UI, VaultPatcher modules, and auto-generates VaultPatcher and KubeJS tooltip patches, with a Web settings panel.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./skills/*": "./skills/*"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "skills"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "minecraft",
+    "modpack",
+    "translation",
+    "zh_cn",
+    "ftbquests",
+    "patchouli",
+    "kubejs",
+    "我的世界",
+    "整合包",
+    "汉化"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

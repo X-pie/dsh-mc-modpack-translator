@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Minecraft Modpack Translator",
+    "description": "Scans a Minecraft modpack's quests, lang files, Patchouli books, KubeJS text, FancyMenu layouts and tips, translates them into Simplified Chinese, and rebuilds an installable pack."
+  }
+}

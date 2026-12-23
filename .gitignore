@@ -1,0 +1,7 @@
+node_modules/
+.dsh-mc-translator/
+out/
+*.log
+cache.jsonl
+.DS_Store
+Thumbs.db

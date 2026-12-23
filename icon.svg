@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Minecraft Modpack Translator">
+  <rect width="64" height="64" rx="14" fill="#161b22"/>
+  <path d="M12 13h14v5h-9v9h-5z" fill="#3fb950" opacity=".9"/>
+  <path d="M52 51H38v-5h9v-9h5z" fill="#3fb950" opacity=".9"/>
+  <path d="M22 43c9-4 17-12 21-21l4 4c-4 9-12 17-21 21z" fill="#d6a24a"/>
+  <path d="M39 15c4-4 9-4 12-1l-7 7-4-4z" fill="#e8e6e3"/>
+  <path d="M15 46c2-2 5-2 7 0s2 5 0 7c-2 2-5 2-7 0s-2-5 0-7z" fill="#e8e6e3"/>
+  <path d="M34 38h16v4H34zM30 44h12v4H30z" fill="#58a6ff" opacity=".95"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "我的世界整合包翻译器",
+    "description": "扫描整合包的 FTB 任务、语言文件、Patchouli 手册、KubeJS 文本、FancyMenu 菜单与加载提示，翻译为简体中文并重新打包成可安装的整合包。"
+  }
+}

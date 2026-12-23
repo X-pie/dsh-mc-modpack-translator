@@ -1,0 +1,4 @@
+- insert:
+    - id: mc-modpack-translator
+      name: '@local/dsh-mc-modpack-translator'
+      config: {}
